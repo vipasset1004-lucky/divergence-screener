@@ -1,6 +1,36 @@
 {
-  "updated_at": "2026-12-08T10:17:53.642399",
+  "updated_at": "2026-12-15T18:30:38.634884",
   "listings": [
+    {
+      "ticker": "217590",
+      "name": "티엠씨",
+      "themes": [
+        "절연선"
+      ],
+      "is_new_listing": true,
+      "listing_date": "2025-12-15",
+      "weeks_available": 52
+    },
+    {
+      "ticker": "464490",
+      "name": "쿼드메디슨",
+      "themes": [
+        "기초"
+      ],
+      "is_new_listing": true,
+      "listing_date": "2025-12-12",
+      "weeks_available": 53
+    },
+    {
+      "ticker": "261520",
+      "name": "이지스",
+      "themes": [
+        "소프트웨어"
+      ],
+      "is_new_listing": true,
+      "listing_date": "2025-12-11",
+      "weeks_available": 53
+    },
     {
       "ticker": "950250",
       "name": "테라뷰",
@@ -9,7 +39,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-12-09",
-      "weeks_available": 52
+      "weeks_available": 53
     },
     {
       "ticker": "488900",
@@ -19,7 +49,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-11-21",
-      "weeks_available": 55
+      "weeks_available": 56
     },
     {
       "ticker": "388210",
@@ -29,7 +59,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-11-20",
-      "weeks_available": 55
+      "weeks_available": 56
     },
     {
       "ticker": "403850",
@@ -39,7 +69,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-11-18",
-      "weeks_available": 55
+      "weeks_available": 56
     },
     {
       "ticker": "403810",
@@ -49,7 +79,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-11-18",
-      "weeks_available": 55
+      "weeks_available": 56
     },
     {
       "ticker": "459550",
@@ -59,7 +89,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-11-17",
-      "weeks_available": 55
+      "weeks_available": 56
     },
     {
       "ticker": "061090",
@@ -69,7 +99,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-11-14",
-      "weeks_available": 56
+      "weeks_available": 57
     },
     {
       "ticker": "494120",
@@ -79,7 +109,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-11-13",
-      "weeks_available": 56
+      "weeks_available": 57
     },
     {
       "ticker": "469610",
@@ -89,7 +119,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-11-07",
-      "weeks_available": 57
+      "weeks_available": 58
     },
     {
       "ticker": "486990",
@@ -99,7 +129,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-11-03",
-      "weeks_available": 57
+      "weeks_available": 58
     },
     {
       "ticker": "014950",
@@ -109,7 +139,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-10-27",
-      "weeks_available": 58
+      "weeks_available": 59
     },
     {
       "ticker": "317450",
@@ -119,7 +149,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-10-01",
-      "weeks_available": 62
+      "weeks_available": 63
     },
     {
       "ticker": "488280",
@@ -129,7 +159,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-09-19",
-      "weeks_available": 64
+      "weeks_available": 65
     },
     {
       "ticker": "342870",
@@ -139,7 +169,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-09-09",
-      "weeks_available": 65
+      "weeks_available": 66
     },
     {
       "ticker": "496320",
@@ -149,7 +179,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-09-08",
-      "weeks_available": 65
+      "weeks_available": 66
     },
     {
       "ticker": "318060",
@@ -159,7 +189,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-08-25",
-      "weeks_available": 67
+      "weeks_available": 68
     },
     {
       "ticker": "397810",
@@ -169,7 +199,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-08-22",
-      "weeks_available": 68
+      "weeks_available": 69
     },
     {
       "ticker": "125490",
@@ -179,7 +209,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-08-20",
-      "weeks_available": 68
+      "weeks_available": 69
     },
     {
       "ticker": "484590",
@@ -189,7 +219,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-08-18",
-      "weeks_available": 68
+      "weeks_available": 69
     },
     {
       "ticker": "456160",
@@ -199,7 +229,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-08-14",
-      "weeks_available": 69
+      "weeks_available": 70
     },
     {
       "ticker": "439260",
@@ -209,7 +239,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-08-01",
-      "weeks_available": 71
+      "weeks_available": 72
     },
     {
       "ticker": "468530",
@@ -219,7 +249,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-07-29",
-      "weeks_available": 71
+      "weeks_available": 72
     },
     {
       "ticker": "475230",
@@ -229,7 +259,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-07-28",
-      "weeks_available": 71
+      "weeks_available": 72
     },
     {
       "ticker": "380550",
@@ -239,7 +269,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-07-25",
-      "weeks_available": 72
+      "weeks_available": 73
     },
     {
       "ticker": "484120",
@@ -249,7 +279,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-07-23",
-      "weeks_available": 72
+      "weeks_available": 73
     },
     {
       "ticker": "331740",
@@ -259,7 +289,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-07-15",
-      "weeks_available": 73
+      "weeks_available": 74
     },
     {
       "ticker": "462310",
@@ -269,7 +299,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-07-09",
-      "weeks_available": 74
+      "weeks_available": 75
     },
     {
       "ticker": "234030",
@@ -279,7 +309,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-07-07",
-      "weeks_available": 74
+      "weeks_available": 75
     },
     {
       "ticker": "463020",
@@ -289,7 +319,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-07-04",
-      "weeks_available": 75
+      "weeks_available": 76
     },
     {
       "ticker": "455180",
@@ -299,7 +329,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-06-17",
-      "weeks_available": 77
+      "weeks_available": 78
     },
     {
       "ticker": "340450",
@@ -309,7 +339,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-06-11",
-      "weeks_available": 78
+      "weeks_available": 79
     },
     {
       "ticker": "474650",
@@ -319,7 +349,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-06-10",
-      "weeks_available": 78
+      "weeks_available": 79
     },
     {
       "ticker": "475430",
@@ -329,7 +359,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-06-02",
-      "weeks_available": 79
+      "weeks_available": 80
     },
     {
       "ticker": "287840",
@@ -339,7 +369,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-23",
-      "weeks_available": 81
+      "weeks_available": 82
     },
     {
       "ticker": "483650",
@@ -349,7 +379,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-22",
-      "weeks_available": 81
+      "weeks_available": 82
     },
     {
       "ticker": "489460",
@@ -359,7 +389,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-20",
-      "weeks_available": 81
+      "weeks_available": 82
     },
     {
       "ticker": "424870",
@@ -369,7 +399,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-19",
-      "weeks_available": 81
+      "weeks_available": 82
     },
     {
       "ticker": "188040",
@@ -379,7 +409,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-16",
-      "weeks_available": 82
+      "weeks_available": 83
     },
     {
       "ticker": "125020",
@@ -389,7 +419,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-15",
-      "weeks_available": 82
+      "weeks_available": 83
     },
     {
       "ticker": "376900",
@@ -399,7 +429,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-12",
-      "weeks_available": 82
+      "weeks_available": 83
     },
     {
       "ticker": "476040",
@@ -409,7 +439,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-09",
-      "weeks_available": 83
+      "weeks_available": 84
     },
     {
       "ticker": "136150",
@@ -419,7 +449,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-09",
-      "weeks_available": 83
+      "weeks_available": 84
     },
     {
       "ticker": "459510",
@@ -429,7 +459,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-05-08",
-      "weeks_available": 83
+      "weeks_available": 84
     },
     {
       "ticker": "364950",
@@ -439,7 +469,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-04-29",
-      "weeks_available": 84
+      "weeks_available": 85
     },
     {
       "ticker": "081180",
@@ -449,7 +479,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-04-28",
-      "weeks_available": 84
+      "weeks_available": 85
     },
     {
       "ticker": "481070",
@@ -459,7 +489,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-04-03",
-      "weeks_available": 88
+      "weeks_available": 89
     },
     {
       "ticker": "101970",
@@ -469,7 +499,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-03-28",
-      "weeks_available": 89
+      "weeks_available": 90
     },
     {
       "ticker": "462860",
@@ -479,7 +509,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-03-24",
-      "weeks_available": 89
+      "weeks_available": 90
     },
     {
       "ticker": "444530",
@@ -489,7 +519,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-03-21",
-      "weeks_available": 90
+      "weeks_available": 91
     },
     {
       "ticker": "484810",
@@ -499,7 +529,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-03-20",
-      "weeks_available": 90
+      "weeks_available": 91
     },
     {
       "ticker": "098070",
@@ -509,7 +539,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-03-20",
-      "weeks_available": 90
+      "weeks_available": 91
     },
     {
       "ticker": "480370",
@@ -519,7 +549,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-03-17",
-      "weeks_available": 90
+      "weeks_available": 91
     },
     {
       "ticker": "031210",
@@ -529,16 +559,6 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-03-14",
-      "weeks_available": 91
-    },
-    {
-      "ticker": "460870",
-      "name": "에스엠씨지",
-      "themes": [
-        "유리"
-      ],
-      "is_new_listing": true,
-      "listing_date": "2025-03-07",
       "weeks_available": 92
     },
     {
@@ -549,7 +569,17 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-03-07",
-      "weeks_available": 92
+      "weeks_available": 93
+    },
+    {
+      "ticker": "460870",
+      "name": "에스엠씨지",
+      "themes": [
+        "유리"
+      ],
+      "is_new_listing": true,
+      "listing_date": "2025-03-07",
+      "weeks_available": 93
     },
     {
       "ticker": "393970",
@@ -569,7 +599,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-28",
-      "weeks_available": 93
+      "weeks_available": 94
     },
     {
       "ticker": "489500",
@@ -579,7 +609,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-25",
-      "weeks_available": 93
+      "weeks_available": 94
     },
     {
       "ticker": "479960",
@@ -589,7 +619,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-24",
-      "weeks_available": 93
+      "weeks_available": 94
     },
     {
       "ticker": "463480",
@@ -599,7 +629,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-20",
-      "weeks_available": 94
+      "weeks_available": 95
     },
     {
       "ticker": "303810",
@@ -609,7 +639,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-17",
-      "weeks_available": 94
+      "weeks_available": 95
     },
     {
       "ticker": "475830",
@@ -619,7 +649,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-14",
-      "weeks_available": 95
+      "weeks_available": 96
     },
     {
       "ticker": "240550",
@@ -629,7 +659,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-13",
-      "weeks_available": 95
+      "weeks_available": 96
     },
     {
       "ticker": "212710",
@@ -639,7 +669,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-12",
-      "weeks_available": 95
+      "weeks_available": 96
     },
     {
       "ticker": "064400",
@@ -649,17 +679,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-05",
-      "weeks_available": 96
-    },
-    {
-      "ticker": "462980",
-      "name": "아이지넷",
-      "themes": [
-        "기타"
-      ],
-      "is_new_listing": true,
-      "listing_date": "2025-02-04",
-      "weeks_available": 96
+      "weeks_available": 97
     },
     {
       "ticker": "452450",
@@ -669,7 +689,17 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-04",
-      "weeks_available": 96
+      "weeks_available": 97
+    },
+    {
+      "ticker": "462980",
+      "name": "아이지넷",
+      "themes": [
+        "기타"
+      ],
+      "is_new_listing": true,
+      "listing_date": "2025-02-04",
+      "weeks_available": 97
     },
     {
       "ticker": "482630",
@@ -679,17 +709,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-02-03",
-      "weeks_available": 96
-    },
-    {
-      "ticker": "096250",
-      "name": "와이즈넛",
-      "themes": [
-        "소프트웨어"
-      ],
-      "is_new_listing": true,
-      "listing_date": "2025-01-24",
-      "weeks_available": 98
+      "weeks_available": 97
     },
     {
       "ticker": "450950",
@@ -699,7 +719,17 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-01-24",
-      "weeks_available": 98
+      "weeks_available": 99
+    },
+    {
+      "ticker": "096250",
+      "name": "와이즈넛",
+      "themes": [
+        "소프트웨어"
+      ],
+      "is_new_listing": true,
+      "listing_date": "2025-01-24",
+      "weeks_available": 99
     },
     {
       "ticker": "373160",
@@ -709,7 +739,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-01-24",
-      "weeks_available": 98
+      "weeks_available": 99
     },
     {
       "ticker": "475460",
@@ -719,7 +749,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-01-23",
-      "weeks_available": 98
+      "weeks_available": 99
     },
     {
       "ticker": "478560",
@@ -729,7 +759,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-01-21",
-      "weeks_available": 98
+      "weeks_available": 99
     },
     {
       "ticker": "332190",
@@ -739,37 +769,7 @@
       ],
       "is_new_listing": true,
       "listing_date": "2025-01-14",
-      "weeks_available": 99
-    },
-    {
-      "ticker": "432980",
-      "name": "엠에프씨",
-      "themes": [
-        "기초"
-      ],
-      "is_new_listing": true,
-      "listing_date": "2024-12-26",
-      "weeks_available": 102
-    },
-    {
-      "ticker": "387570",
-      "name": "파인메딕스",
-      "themes": [
-        "료용"
-      ],
-      "is_new_listing": true,
-      "listing_date": "2024-12-26",
-      "weeks_available": 102
-    },
-    {
-      "ticker": "177900",
-      "name": "쓰리에이로직스",
-      "themes": [
-        "반도체"
-      ],
-      "is_new_listing": true,
-      "listing_date": "2024-12-24",
-      "weeks_available": 102
+      "weeks_available": 100
     }
   ]
 }
